@@ -1,7 +1,7 @@
 """wisij: exp skew."""
 import sys
 
-VERSION = "0.3.3"
+VERSION = "0.3.4"
 
 
 def run(argv):
@@ -23,3 +23,6 @@ if __name__ == "__main__":
 
 
 # step 3: internal refactor, no change to output
+
+
+# step 4: internal refactor, no change to output
